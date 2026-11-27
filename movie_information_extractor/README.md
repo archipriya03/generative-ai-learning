@@ -123,6 +123,13 @@ Run the Streamlit Pydantic UI:
 uv run streamlit run movie_information_extractor/UI_json_core.py
 ```
 
+## 🎥 Project Demo
+
+Watch the UI demonstration:
+
+[▶ View Movie Information Extractor Demo](Screen%20Recording%202026-11-27%20232701.mp4)
+
+
 ## 🎯 Learning Objectives
 
 - Understand LangChain ChatPromptTemplate.
