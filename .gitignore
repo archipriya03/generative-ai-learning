@@ -1,13 +1,16 @@
+
 # Python-generated files
 __pycache__/
-*.py[oc]
+*.py[cod]
+*.egg-info/
 build/
 dist/
 wheels/
-*.egg-info
 
 # Virtual environments
-.venv
+.venv/
+venv/
+env/
 
 # Environment variables and API secrets
 .env
@@ -16,3 +19,10 @@ wheels/
 
 # Streamlit secrets
 .streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
